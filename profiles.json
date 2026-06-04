@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "Michael Johnson",
+        "age": 28,
+        "location": "New York, NY",
+        "bio": "Love hiking and photography",
+        "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80",
+        "tags": ["Hiking", "Photography", "Travel"]
+    },
+    {
+        "id": 2,
+        "name": "Sarah Williams",
+        "age": 25,
+        "location": "Los Angeles, CA",
+        "bio": "Coffee enthusiast and book lover",
+        "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80",
+        "tags": ["Coffee", "Books", "Art"]
+    },
+    {
+        "id": 3,
+        "name": "David Chen",
+        "age": 32,
+        "location": "San Francisco, CA",
+        "bio": "Tech enthusiast and gamer",
+        "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80",
+        "tags": ["Technology", "Gaming", "Movies"]
+    },
+    {
+        "id": 4,
+        "name": "Emma Rodriguez",
+        "age": 27,
+        "location": "Miami, FL",
+        "bio": "Yoga instructor and nature lover",
+        "image": "https://images.unsplash.com/photo-1544037995-3fb6469f5b39?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=774&q=80",
+        "tags": ["Yoga", "Nature", "Health"]
+    }
+]
